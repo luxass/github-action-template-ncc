@@ -7,7 +7,7 @@
     "email": "lucasnrgaard@gmail.com",
     "url": "https://luxass.dev"
   },
-  "packageManager": "pnpm@12.15.0",
+  "packageManager": "pnpm@12.27.0",
   "license": "MIT",
   "main": "dist/index.js",
   "scripts": {
@@ -16,14 +16,14 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@actions/core": "3.0.0"
+    "@actions/core": "3.0.1"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@types/node": "25.5.0",
-    "@vercel/ncc": "0.38.4",
-    "eslint": "10.15.0",
-    "typescript": "5.9.3",
+    "@types/node": "26.6.11",
+    "@vercel/ncc": "0.45.0",
+    "eslint": "10.16.0",
+    "typescript": "6.0.3",
     "typescript-eslint": "8.74.0"
   }
 }
